@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "library": {
+      "command": "node",
+      "args": ["C:/Users/Dell/Desktop/383p/library-system/mcp-server/index.js"],
+      "env": {
+        "LIBRARY_API_URL": "http://127.0.0.1:8000/api",
+        "LIBRARY_EMAIL": "librarian@library.test",
+        "LIBRARY_PASSWORD": "password"
+      }
+    }
+  }
+}
